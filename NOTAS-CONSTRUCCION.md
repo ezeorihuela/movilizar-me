@@ -88,3 +88,5 @@ Ajuste posterior (instrucción de Ezequiel vía chat principal, commit a6809f7):
 
 ## v5 (2026-11-24, aprobado por Ezequiel tras capturas)
 Rediseño inspirado en Open Eyes: Poppins en titulares, Source Serif 4 a 20px en lectura, columna de 1040px, etiquetas en mayúsculas, ritmo de espaciado amplio. Ministerio se dividió en páginas propias (CESI, Plantación, González en Misión); el formulario de CESI vive solo al final de la página de CESI. La banda de cifras usa las palabras de escala de Ezequiel (Cientos, Docenas, Iglesias, Familias), sin números chicos. Generador: ../gen_v5.py; carpeta de trabajo: ../site-v5/.
+
+- **2026-12-05:** el hábito 3 de XPLORE quedó renombrado de «Acoger» a **Recibir** en todo el sitio en español (nombre del hábito, listas de los cinco hábitos y ecos en verbo: reciba, recibir), por decisión de Ezequiel del 2 de diciembre de 2026. Renombre completo y verificado en vivo.
