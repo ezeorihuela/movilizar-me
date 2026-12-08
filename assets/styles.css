@@ -296,3 +296,17 @@ html.anim .rv.in{
   .prog-card:hover,.feat:hover,.btn:hover{transform:none}
   .prog-card:hover img{transform:none}
 }
+
+/* ---------- Menu movil ---------- */
+.nav-toggle{display:none;background:none;border:0;color:var(--morado-oscuro);cursor:pointer;padding:.35rem;line-height:0}
+@media (max-width:900px){
+  .nav-toggle{display:block}
+  .brand img{height:36px}
+  .header-cta{padding:.45rem .8rem;font-size:.88rem}
+  .main-nav{display:none;position:absolute;top:100%;left:0;right:0;margin-left:0;background:#fff;border-bottom:1px solid var(--borde);box-shadow:0 18px 30px rgba(31,27,75,.14);z-index:60;padding:.6rem 5vw 1rem}
+  .site-header.nav-open .main-nav{display:block}
+  .main-nav ul{flex-direction:column;gap:0}
+  .main-nav li{border-top:1px solid var(--borde)}
+  .main-nav li:first-child{border-top:0}
+  .main-nav a{display:block;padding:.8rem .2rem;font-size:1.05rem}
+}

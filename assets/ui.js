@@ -15,3 +15,21 @@
   }, { threshold: 0.1, rootMargin: "0px 0px -6% 0px" });
   els.forEach(function (el) { io.observe(el); });
 })();
+
+/* MovilizarMe: menu movil. El boton solo se ve en pantallas chicas
+   (CSS) y abre o cierra la navegacion principal. */
+(function () {
+  var btn = document.querySelector(".nav-toggle");
+  var header = document.querySelector(".site-header");
+  if (!btn || !header) return;
+  btn.addEventListener("click", function () {
+    var open = header.classList.toggle("nav-open");
+    btn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  header.querySelectorAll(".main-nav a").forEach(function (a) {
+    a.addEventListener("click", function () {
+      header.classList.remove("nav-open");
+      btn.setAttribute("aria-expanded", "false");
+    });
+  });
+})();
