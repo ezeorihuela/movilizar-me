@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Library - MovilizarMe</title>
-<meta name="description" content="The MovilizarMe Library: Christian books organized by author, with a catalog and a reader.">
+<meta name="description" content="The MovilizarMe Library: 6,986 Christian books organized by author. Search the catalog, request the one you need, and we email you the link.">
 <link rel="canonical" href="https://movilizar.me/en/library/">
 <link rel="alternate" hreflang="es" href="https://movilizar.me/es/biblioteca/">
 <link rel="alternate" hreflang="en" href="https://movilizar.me/en/library/">
@@ -14,14 +14,14 @@
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="es_ES">
 <meta property="og:title" content="Library - MovilizarMe">
-<meta property="og:description" content="The MovilizarMe Library: Christian books organized by author, with a catalog and a reader.">
+<meta property="og:description" content="The MovilizarMe Library: 6,986 Christian books organized by author. Search the catalog, request the one you need, and we email you the link.">
 <meta property="og:url" content="https://movilizar.me/en/library/">
 <meta property="og:image" content="https://movilizar.me/assets/img/oracion-sturgis.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="1200">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Library - MovilizarMe">
-<meta name="twitter:description" content="The MovilizarMe Library: Christian books organized by author, with a catalog and a reader.">
+<meta name="twitter:description" content="The MovilizarMe Library: 6,986 Christian books organized by author. Search the catalog, request the one you need, and we email you the link.">
 <meta name="twitter:image" content="https://movilizar.me/assets/img/oracion-sturgis.jpg">
 <link rel="icon" type="image/png" href="../../assets/MovilizarMe-favicon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -52,15 +52,34 @@ gtag('config', 'G-DK69PTG0WY');
 <div class="page-hero rv"><div class="wrap">
   <p class="eyebrow">Library</p>
   <h1>A library that works like a library</h1>
-  <p class="lead">The MovilizarMe Library gathers Ezequiel's Christian books: one single library, organized and cataloged, also made to share with the family.</p>
+  <p class="lead">The MovilizarMe Library gathers thousands of Christian books, organized by author, with a catalog you can search right here. If a book would serve you, request it with a short form and the download link will arrive in your email.</p>
 </div></div>
 <section class="tight rv"><div class="wrap">
   <ul class="steps">
     <li><span class="step-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M8.5 6H21M8.5 12H21M8.5 18H21M3.5 6h.01M3.5 12h.01M3.5 18h.01"/></svg></span><h3>Organized by author</h3><p>Every book is copied and organized into author folders, with full, standardized names.</p></li>
-    <li><span class="step-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><h3>A living catalog</h3><p>The catalog searches by author, title and subject across thousands of books.</p></li>
-    <li><span class="step-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 4h6a4 4 0 0 1 4 4v12a3 3 0 0 0-3-3H2z"/><path d="M22 4h-6a4 4 0 0 0-4 4v12a3 3 0 0 1 3-3h7z"/></svg></span><h3>A reader included</h3><p>The library includes a reader to open books and pick up where you left off, on any device.</p></li>
+    <li><span class="step-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span><h3>A searchable catalog</h3><p>Search by author, title or subject across 6,986 books, and keep the code of the one you need.</p></li>
+    <li><span class="step-ico"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 6L2 7"/></svg></span><h3>Request it and we email it</h3><p>Fill out a short form: who you are, your church or ministry, and how the book would serve you. The download link arrives in your email automatically.</p></li>
   </ul>
-  <p style="margin-top:2rem">Each file's content is reviewed, not just its name: no valuable book is lost. Looking for a specific title? <a href="../../en/contact/index.html">Write to us</a> and we will check the catalog.</p>
+</div></section>
+<section class="rv" id="catalog"><div class="wrap">
+  <p class="eyebrow">Catalog</p>
+  <h2>Search the catalog</h2>
+  <form class="cform" id="form-catalogo" role="search">
+    <div class="cform-grid">
+      <label>Search by author, title or subject<span style="display:flex;gap:.6rem;margin-top:.4rem"><input type="search" id="buscador-libros" placeholder="Search by author, title, subject or code…" style="flex:1 1 auto;min-width:0;margin-top:0" disabled><button type="submit" class="btn" id="boton-buscar" disabled>Search</button></span></label>
+      <label>Subject<select id="filtro-tema"><option value="">All subjects</option></select></label>
+    </div>
+  </form>
+  <noscript><p class="small">Enable JavaScript in your browser to search the catalog.</p></noscript>
+  <p id="conteo-libros" class="small" role="status"></p>
+  <div id="resultados-libros"></div>
+  <p class="small" style="margin-top:2rem">The catalog shows each book's information; every file's content is reviewed, not just its name. Download links are delivered only in response to a registered request, to respect copyright and to know whom we are serving. If you cannot find a title, <a href="../../en/contact/index.html">write to us</a> and we will look it up for you.</p>
+</div></section>
+<section class="band rv"><div class="wrap verse">
+  <p class="eyebrow">Prayer letters</p>
+  <h2>Receive the prayer letters</h2>
+  <p>In the letters we share prayer requests and reports from the field. When you request a book you can subscribe by checking a box on the form, or you can do it directly here:</p>
+  <p><a class="btn" href="https://docs.google.com/forms/d/e/1FAIpQLSc66HaE_I0aQD2uYwXZwxjLxUvhgw0RUrlkx0reaVAXkXZFJQ/viewform" target="_blank" rel="noopener">Subscribe to the letters</a></p>
 </div></section>
 
 </main>
@@ -77,5 +96,6 @@ gtag('config', 'G-DK69PTG0WY');
 </footer>
 <script src="../../assets/lang.js" defer></script>
 <script src="../../assets/ui.js" defer></script>
+<script src="../../assets/biblioteca.js" defer></script>
 </body>
 </html>
