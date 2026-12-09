@@ -310,3 +310,28 @@ html.anim .rv.in{
   .main-nav li:first-child{border-top:0}
   .main-nav a{display:block;padding:.8rem .2rem;font-size:1.05rem}
 }
+
+/* ---------- Reestructura 2026: desplegable de Ministerio ---------- */
+.main-nav li.has-sub{position:relative}
+.main-nav .subnav{
+  position:absolute;top:100%;left:50%;transform:translateX(-50%);z-index:70;
+  background:#fff;border:1px solid var(--borde);border-radius:.6rem;
+  box-shadow:0 18px 34px rgba(53,43,77,.16);
+  padding:.55rem 0;min-width:18rem;list-style:none;margin:0;
+  display:none;flex-direction:column;gap:0;
+}
+.main-nav li.has-sub:hover .subnav,.main-nav li.has-sub:focus-within .subnav{display:flex}
+.main-nav .subnav a{display:block;padding:.6rem 1.2rem;font-size:.95rem;white-space:nowrap}
+.main-nav .subnav a:hover{background:var(--fondo-banda);color:var(--morado);text-decoration:none}
+@media (max-width:900px){
+  .main-nav .subnav{
+    position:static;transform:none;display:flex;min-width:0;
+    background:transparent;border:0;border-radius:0;box-shadow:none;padding:0 0 .4rem;
+  }
+  .main-nav .subnav li{border-top:0}
+  .main-nav .subnav a{padding:.55rem .2rem .55rem 1.2rem;font-size:1rem;white-space:normal}
+}
+
+/* ---------- Reestructura 2026: tarjetas simples parejas ---------- */
+.cards .card{display:flex;flex-direction:column}
+.cards .card a{margin-top:auto}

@@ -8,19 +8,3 @@ document.addEventListener("click", function (e) {
   }
 });
 
-// Popups de confianza del pie (Sitio seguro / Google Safe Browsing).
-document.addEventListener("click", function (e) {
-  var b = e.target.closest ? e.target.closest("[data-dlg]") : null;
-  if (b) {
-    var d = document.getElementById(b.getAttribute("data-dlg"));
-    if (d && d.showModal) d.showModal();
-    return;
-  }
-  var c = e.target.closest ? e.target.closest(".dlg-close") : null;
-  if (c) {
-    var dlg = c.closest("dialog");
-    if (dlg) dlg.close();
-    return;
-  }
-  if (e.target.tagName === "DIALOG") e.target.close();
-});
