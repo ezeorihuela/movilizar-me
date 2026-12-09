@@ -335,3 +335,7 @@ html.anim .rv.in{
 /* ---------- Reestructura 2026: tarjetas simples parejas ---------- */
 .cards .card{display:flex;flex-direction:column}
 .cards .card a{margin-top:auto}
+
+/* ---------- Ajustes CESI 2026: respiro tras pasos y tarjetas ---------- */
+.steps + p{margin-top:2.4rem}
+.feats + .split{margin-top:2.4rem}
